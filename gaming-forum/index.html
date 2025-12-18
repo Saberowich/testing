@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>GameHub Forum</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>🎮 GameHub Forum</h1>
+      <p>Talk about your favorite games</p>
+    </header>
+
+    <main>
+      <section class="new-post">
+        <h2>Create a Post</h2>
+        <input type="text" id="title" placeholder="Post title" />
+
+        <select id="category">
+          <option value="FPS">FPS</option>
+          <option value="RPG">RPG</option>
+          <option value="Strategy">Strategy</option>
+        </select>
+
+        <textarea id="content" placeholder="Write your post..."></textarea>
+        <button onclick="addPost()">Post</button>
+      </section>
+
+      <section class="posts">
+        <h2>Forum Posts</h2>
+        <div id="postList"></div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
